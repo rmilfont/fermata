@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" fill="none" aria-hidden="true">
+  <!-- Duas colcheias ligadas por travessa. -->
+  <ellipse cx="18" cy="56" rx="10" ry="7.5" transform="rotate(-24 18 56)" fill="currentColor"/>
+  <line x1="27" y1="54" x2="27" y2="22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="52" cy="56" rx="10" ry="7.5" transform="rotate(-24 52 56)" fill="currentColor"/>
+  <line x1="61" y1="54" x2="61" y2="22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 27 22 L 61 22 L 62 15 L 28 15 Z" fill="currentColor"/>
+</svg>

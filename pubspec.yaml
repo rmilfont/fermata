@@ -1,0 +1,53 @@
+name: fermata
+description: "Fermata — metronome app (Rhythmic Atelier design)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_soloud: ^3.5.4
+  provider: ^6.1.2
+  flutter_svg: ^2.2.0
+  record: ^6.2.0
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - assets/logo-fermata-png.png
+    - assets/sounds/
+    - assets/icons/
+
+# icon.png is non-square; icon_launcher.png is 1024² white canvas (generated from icon.png).
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+  macos:
+    generate: true
+  windows:
+    generate: true
+  image_path: assets/icon_launcher.png
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/icon_launcher.png
+  # Percentual de inset no foreground (maior = ícone visualmente menor no launcher Android).
+  adaptive_icon_foreground_inset: 22
+  background_color_ios: "#FFFFFF"
+  remove_alpha_ios: true

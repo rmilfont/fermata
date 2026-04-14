@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pré–Android 12: fundo sólido + PNG centrado sem escala (tamanho intrínseco).
+     Se o PNG for mais largo que o ecrã em px, o SO pode cortar nas margens até
+     o primeiro frame Flutter (BrandedSplashGate) corrigir com contain. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_background" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/logo_fermata" />
+    </item>
+</layer-list>

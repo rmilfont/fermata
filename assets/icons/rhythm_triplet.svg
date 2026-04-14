@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 84" fill="none" aria-hidden="true">
+  <!-- Tercina: colcheias + travessa + arco de tuplet e número 3. -->
+  <path d="M 16 24 Q 66 6 116 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round"/>
+  <text x="66" y="22" text-anchor="middle" font-size="17" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="currentColor">3</text>
+  <ellipse cx="22" cy="64" rx="9" ry="7" transform="rotate(-24 22 64)" fill="currentColor"/>
+  <line x1="30" y1="62" x2="30" y2="30" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="66" cy="64" rx="9" ry="7" transform="rotate(-24 66 64)" fill="currentColor"/>
+  <line x1="74" y1="62" x2="74" y2="30" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="110" cy="64" rx="9" ry="7" transform="rotate(-24 110 64)" fill="currentColor"/>
+  <line x1="118" y1="62" x2="118" y2="30" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 30 30 L 118 30 L 119 23 L 31 23 Z" fill="currentColor"/>
+</svg>

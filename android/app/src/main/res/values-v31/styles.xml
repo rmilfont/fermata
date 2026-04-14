@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Android 12+: o sistema só pinta fundo sólido + ícone animado (máscara circular).
+      Não usar o PNG retangular largo como animatedIcon — seria cortado/distorto.
+      O ícone do launcher cumpre a convenção; o logo retangular proporcional aparece
+      no primeiro frame Flutter (BrandedSplashGate), com a mesma splash_background.
+    -->
+    <style name="LaunchTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/splash_background</item>
+        <item name="postSplashScreenTheme">@style/NormalTheme</item>
+    </style>
+</resources>
